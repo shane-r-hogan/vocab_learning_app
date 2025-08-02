@@ -1,0 +1,388 @@
+{
+  "obfuscate": {
+    "Date Added": "07-14-25",
+    "Definition": "to make something unclear or unintelligible",
+    "Test History": [
+      {
+        "date": "07-18-25",
+        "correct": true
+      },
+      {
+        "date": "07-29-25",
+        "correct": true
+      },
+      {
+        "date": "07-29-25",
+        "correct": true
+      }
+    ],
+    "Test Count": 3,
+    "Correct Count": 3,
+    "Last Tested": "07-29-25"
+  },
+  "pernicious": {
+    "Date Added": "07-14-25",
+    "Definition": "harmful in a subtle or gradual way",
+    "Test History": [
+      {
+        "date": "07-29-25",
+        "correct": true
+      },
+      {
+        "date": "07-29-25",
+        "correct": false
+      },
+      {
+        "date": "07-29-25",
+        "correct": false
+      },
+      {
+        "date": "07-31-25",
+        "correct": true
+      },
+      {
+        "date": "07-31-25",
+        "correct": true
+      }
+    ],
+    "Test Count": 5,
+    "Correct Count": 3,
+    "Last Tested": "07-31-25"
+  },
+  "profligate": {
+    "Date Added": "07-14-25",
+    "Definition": "an abandoned person; one openly and shamelessly vicious; a dissolute person.",
+    "Test History": [
+      {
+        "date": "07-29-25",
+        "correct": false
+      },
+      {
+        "date": "07-29-25",
+        "correct": true
+      },
+      {
+        "date": "07-29-25",
+        "correct": false
+      },
+      {
+        "date": "07-31-25",
+        "correct": true
+      },
+      {
+        "date": "07-31-25",
+        "correct": false
+      }
+    ],
+    "Test Count": 5,
+    "Correct Count": 2,
+    "Last Tested": "07-31-25"
+  },
+  "aberrant": {
+    "Date Added": "07-16-25",
+    "Definition": "deviating from what is normal, usual, or expected; abnormal",
+    "Test History": [
+      {
+        "date": "07-27-25",
+        "correct": true
+      },
+      {
+        "date": "07-29-25",
+        "correct": true
+      }
+    ],
+    "Test Count": 2,
+    "Correct Count": 2,
+    "Last Tested": "07-29-25"
+  },
+  "bellicose": {
+    "Date Added": "07-16-25",
+    "Definition": "Inclined or eager to fight; aggressively hostile or warlike.",
+    "Test History": [
+      {
+        "date": "07-29-25",
+        "correct": true
+      },
+      {
+        "date": "07-31-25",
+        "correct": false
+      }
+    ],
+    "Test Count": 2,
+    "Correct Count": 1,
+    "Last Tested": "07-31-25"
+  },
+  "circumspect": {
+    "Date Added": "07-16-25",
+    "Definition": "cautious and careful to consider all circumstances and possible consequences",
+    "Test History": [
+      {
+        "date": "07-29-25",
+        "correct": false
+      },
+      {
+        "date": "07-29-25",
+        "correct": false
+      },
+      {
+        "date": "07-29-25",
+        "correct": true
+      },
+      {
+        "date": "07-31-25",
+        "correct": true
+      },
+      {
+        "date": "07-31-25",
+        "correct": true
+      }
+    ],
+    "Test Count": 5,
+    "Correct Count": 3,
+    "Last Tested": "07-31-25"
+  },
+  "ephemeral": {
+    "Date Added": "07-16-25",
+    "Definition": "Lasting for a very short time.",
+    "Test History": [
+      {
+        "date": "07-29-25",
+        "correct": true
+      }
+    ],
+    "Test Count": 1,
+    "Correct Count": 1,
+    "Last Tested": "07-29-25"
+  },
+  "fastidious": {
+    "Date Added": "07-16-25",
+    "Definition": "Very attentive to detail and accuracy; requiring excessive care; hard to please.",
+    "Test History": [
+      {
+        "date": "07-31-25",
+        "correct": true
+      }
+    ],
+    "Test Count": 1,
+    "Correct Count": 1,
+    "Last Tested": "07-31-25"
+  },
+  "iconoclast": {
+    "Date Added": "07-16-25",
+    "Definition": "Someone who attacks or challenges longstanding traditions, beliefs, or institutions.",
+    "Test History": [
+      {
+        "date": "07-29-25",
+        "correct": true
+      },
+      {
+        "date": "07-29-25",
+        "correct": false
+      },
+      {
+        "date": "07-29-25",
+        "correct": true
+      },
+      {
+        "date": "07-31-25",
+        "correct": false
+      },
+      {
+        "date": "07-31-25",
+        "correct": false
+      }
+    ],
+    "Test Count": 5,
+    "Correct Count": 2,
+    "Last Tested": "07-31-25"
+  },
+  "imperious": {
+    "Date Added": "07-16-25",
+    "Definition": "Arrogantly domineering or excessively authoritative.",
+    "Test History": [
+      {
+        "date": "07-29-25",
+        "correct": true
+      },
+      {
+        "date": "07-31-25",
+        "correct": false
+      },
+      {
+        "date": "07-31-25",
+        "correct": true
+      }
+    ],
+    "Test Count": 3,
+    "Correct Count": 2,
+    "Last Tested": "07-31-25"
+  },
+  "perfunctory": {
+    "Date Added": "07-16-25",
+    "Definition": "Done with minimal effort, care, or reflection; mechanical or routine.",
+    "Test History": [
+      {
+        "date": "07-26-25",
+        "correct": false
+      },
+      {
+        "date": "07-28-25",
+        "correct": false
+      },
+      {
+        "date": "07-29-25",
+        "correct": true
+      },
+      {
+        "date": "07-29-25",
+        "correct": false
+      },
+      {
+        "date": "07-31-25",
+        "correct": true
+      },
+      {
+        "date": "07-31-25",
+        "correct": false
+      },
+      {
+        "date": "07-31-25",
+        "correct": true
+      },
+      {
+        "date": "07-31-25",
+        "correct": false
+      },
+      {
+        "date": "07-31-25",
+        "correct": true
+      }
+    ],
+    "Test Count": 9,
+    "Correct Count": 4,
+    "Last Tested": "07-31-25"
+  },
+  "proscribe": {
+    "Date Added": "07-16-25",
+    "Definition": "formally forbid or prohibit something by law or order",
+    "Test History": [
+      {
+        "date": "07-18-25",
+        "correct": true
+      },
+      {
+        "date": "07-31-25",
+        "correct": false
+      }
+    ],
+    "Test Count": 2,
+    "Correct Count": 1,
+    "Last Tested": "07-31-25"
+  },
+  "sagacious": {
+    "Date Added": "07-16-25",
+    "Definition": "having keen judgment and wise discernment",
+    "Test History": [
+      {
+        "date": "07-24-25",
+        "correct": true
+      },
+      {
+        "date": "07-29-25",
+        "correct": true
+      }
+    ],
+    "Test Count": 2,
+    "Correct Count": 2,
+    "Last Tested": "07-29-25"
+  },
+  "vacillate": {
+    "Date Added": "07-16-25",
+    "Definition": "to waver between different opinions or actions; to be indecisive",
+    "Test History": [
+      {
+        "date": "07-29-25",
+        "correct": true
+      }
+    ],
+    "Test Count": 1,
+    "Correct Count": 1,
+    "Last Tested": "07-29-25"
+  },
+  "veracious": {
+    "Date Added": "07-16-25",
+    "Definition": "truthful; habitually speaking the truth.",
+    "Test History": [
+      {
+        "date": "07-31-25",
+        "correct": true
+      },
+      {
+        "date": "07-31-25",
+        "correct": true
+      }
+    ],
+    "Test Count": 2,
+    "Correct Count": 2,
+    "Last Tested": "07-31-25"
+  },
+  "wistful": {
+    "Date Added": "07-16-25",
+    "Definition": "full of yearning or longing, tinged with melancholy.",
+    "Test History": [
+      {
+        "date": "07-29-25",
+        "correct": true
+      },
+      {
+        "date": "07-29-25",
+        "correct": true
+      }
+    ],
+    "Test Count": 2,
+    "Correct Count": 2,
+    "Last Tested": "07-29-25"
+  },
+  "vivacious": {
+    "Date Added": "07-17-25",
+    "Definition": "Full of lively energy and enthusiasm.",
+    "Test History": [
+      {
+        "date": "07-26-25",
+        "correct": true
+      },
+      {
+        "date": "07-29-25",
+        "correct": true
+      },
+      {
+        "date": "07-29-25",
+        "correct": true
+      }
+    ],
+    "Test Count": 3,
+    "Correct Count": 3,
+    "Last Tested": "07-29-25"
+  },
+  "perspicacious": {
+    "Date Added": "07-18-25",
+    "Definition": "keenly perceptive and able to understand or notice things quickly",
+    "Test History": [
+      {
+        "date": "07-29-25",
+        "correct": true
+      },
+      {
+        "date": "07-29-25",
+        "correct": true
+      },
+      {
+        "date": "07-31-25",
+        "correct": true
+      }
+    ],
+    "Test Count": 3,
+    "Correct Count": 3,
+    "Last Tested": "07-31-25"
+  }
+}
